@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>app.png</file>
+        <file>menu.png</file>
+    </qresource>
+</RCC>
